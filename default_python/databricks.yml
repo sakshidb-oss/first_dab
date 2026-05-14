@@ -1,18 +1,16 @@
 bundle:
   name: sakshi_python_bundle
-
 resources:
   jobs:
     sakshi_python_job:
       name: Sakshi Python Daily Job
       schedule:
-        quartz_cron_expression: "0 0 8 * * ?"
+        quartz_cron_expression: '0 0 8 * * ?'
         timezone_id: Asia/Kolkata
       tasks:
         - task_key: run_python_pipeline
           notebook_task:
             notebook_path: ./notebooks/sakshi_python_job.py
-
 targets:
   dev:
     mode: development

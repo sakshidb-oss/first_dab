@@ -1,19 +1,17 @@
 bundle:
   name: sakshi_sql_bundle
-
 resources:
   jobs:
     sakshi_sql_job:
       name: Sakshi SQL Daily Report
       schedule:
-        quartz_cron_expression: "0 0 9 * * ?"
+        quartz_cron_expression: '0 0 9 * * ?'
         timezone_id: Asia/Kolkata
       tasks:
         - task_key: run_sql_report
           sql_task:
             file:
               path: ./queries/sakshi_sql_job.sql
-
 targets:
   dev:
     mode: development

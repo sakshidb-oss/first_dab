@@ -1,6 +1,5 @@
 bundle:
   name: sakshi_empty_bundle
-
 targets:
   dev:
     mode: development

@@ -1,6 +1,5 @@
 bundle:
   name: sakshi_lakeflow_bundle
-
 resources:
   pipelines:
     sakshi_pipeline:
@@ -10,7 +9,6 @@ resources:
       libraries:
         - notebook:
             path: ./pipeline/sakshi_pipeline.py
-
 targets:
   dev:
     mode: development
