@@ -1,0 +1,19 @@
+bundle:
+  name: sakshi_lakeflow_bundle
+
+resources:
+  pipelines:
+    sakshi_pipeline:
+      name: Sakshi Lakeflow Pipeline
+      catalog: sakshi_catalog
+      target: sakshi_schema
+      libraries:
+        - notebook:
+            path: ./pipeline/sakshi_pipeline.py
+
+targets:
+  dev:
+    mode: development
+    default: true
+  prod:
+    mode: production
